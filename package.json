@@ -1,0 +1,19 @@
+{
+  "name": "vehicle-management-system",
+  "version": "1.0.0",
+  "description": "Backend API for managing vehicle records, owners, registrations, and service details with JWT authentication.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
